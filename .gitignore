@@ -1,0 +1,7 @@
+# study-notes (andrea-c36) local ignores
+*.swo
+.cache/
+.direnv/
+build/
+.obsidian/workspace.json
+.DS_Store
